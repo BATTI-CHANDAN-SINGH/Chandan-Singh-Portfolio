@@ -12,10 +12,28 @@ export const PERSONAL_INFO = {
   bio: 'Computer Science sophomore at SR University with deep competence in Android SDK, Kotlin, and Jetpack Compose. Active builder of physical computing systems (Raspberry Pi/Arduino IoT) and modern interactive React interfaces.',
   location: 'Warangal (Telangana), India',
   cgpa: '8.52/10',
-  availability: 'Open for developer collaborations, technical projects, and summer internships'
+  availability: 'Open for developer collaborations, internships, and technical projects'
 };
 
 export const PROJECTS: Project[] = [
+    {
+    id: 'DriveLegal',
+    title: 'DriveLegal - AI Road Safety Law & Compounding Dashboard',
+    description: 'Built an NLP-based chatbot module for traffic-law queries using pattern matching and predefined response logic.',
+    longDescription: 'DriveLegal is an AI-powered Traffic Law Education & Compounding Dashboard. It helps users understand traffic violations, calculate compounding fees based on government regulations, and learn traffic laws through an interactive quiz system. The application operates in offline-first mode with optional synchronization to live government databases.',
+    image: 'https://github.com/BATTI-CHANDAN-SINGH/DriveLegal/blob/main/logo.png?raw=true',
+    tags: ['Python', 'HTML5, CSS3, JavaScript (Vanilla)', 'Service Worker, Manifest(PWA)'],
+    demoUrl: '#',
+    githubUrl: 'https://github.com/BATTI-CHANDAN-SINGH/DriveLegal',
+    featured: true,
+    role: 'AI Developer',
+    duration: 'Feb 2026',
+    metrics: [
+      { label: 'Module', value: 'AI chatbot' },
+      { label: 'Segmentation', value: 'AI / NLP Chatbot Segment' },
+      { label: 'Purpose', value: 'Offline-first capability' }
+    ]
+  },
   {
     id: 'ezposara-robot',
     title: 'EzpoSara AI Robot',
